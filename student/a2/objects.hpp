@@ -100,9 +100,21 @@ inline std::vector<Object> makeObjects(const Mesh& mesh)
 {
     // TODO A2.3: create three objects sharing mesh, with distinct position/angle/size.
     // Hint: Add Object{mesh pointer, position, angle, size} entries to std::vector<Object>. A2 positions are not measured in pixels.
-    return {
-        {&mesh, {0, 0}, 0, {1, 1}}
-    }; // Prior assignment's single house.
+    // TODO A2.3: mesh를 공유하면서 위치/각도/크기가 서로 다른 오브젝트 세 개를 만든다.
+    // 힌트: std::vector<Object>에 Object{메시 포인터, 위치, 각도, 크기} 항목을 추가한다. A2의 위치는 픽셀 단위가 아니다.
+
+    //return {
+    //    {&mesh, {0, 0}, 0, {1, 1}}
+    //}; // Prior assignment's single house.
+    //   // 이전 과제의 집 한 채.
+
+
+    std::vector<Object> v;
+    v.push_back({ &mesh, {0, 0}, 0,  {1, 1} });
+    v.push_back({ &mesh, {0.3, 0}, 1, {1.5, 1.5} });
+    v.push_back({ &mesh, {0, 0.3}, 90, {2, 2} });
+
+    return v;
 }
 
 inline void updateObject(Object& o, const App& app)
