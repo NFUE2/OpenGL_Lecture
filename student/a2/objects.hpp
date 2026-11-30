@@ -120,6 +120,15 @@ inline void drawObject(const Object& o, GLuint program, bool useSRT = false)
     // Hint: Use the GLint returned by glGetUniformLocation(program, "uModel") with glProgramUniformMatrix3fv(program, location, count, transpose, data). Access matrix data with m.data().
     // (column-major, transpose GL_FALSE).
     // glProgramUniformMatrix3fv uploads to the named program.
+    // TODO A2.5: 모델 행렬을 계산하여 uModel에 업로드한다.
+    // 힌트: glGetUniformLocation(program, "uModel")이 반환한 GLint를 glProgramUniformMatrix3fv(program, location, count, transpose, data)에 사용한다. 행렬 데이터는 m.data()로 접근한다.
+    // (열 우선(column-major), transpose는 GL_FALSE).
+    // glProgramUniformMatrix3fv는 지정한 프로그램에 업로드한다.
+
+    Mat3 mat = modelMatrix(o,useSRT);
+    GLint location = glGetUniformLocation(program,"uModel");
+
+    glProgramUniformMatrix3fv(program,location,1,GL_FALSE,mat.m.data());
 
     drawMesh(*o.mesh);
 }
