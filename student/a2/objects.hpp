@@ -74,7 +74,26 @@ inline Mat3 modelMatrix(const Object& o, bool useSRT = false)
 {
     // TODO A2.2: TRS normally, SRT when useSRT is true.
     // Hint: Reuse translation, rotation, scaling, and Mat3::operator*. A * B applies B first.
-    return Mat3::identity();
+    // TODO A2.2: 기본은 TRS, useSRT가 true이면 SRT.
+    // 힌트: translation, rotation, scaling, Mat3::operator*를 재사용한다. A * B는 B를 먼저 적용한다.
+
+    Mat3 mat = Mat3::identity();
+
+    if (useSRT)
+    {
+        mat = mat * scaling(o.size.x, o.size.y);
+        mat = mat * rotation(o.angle);
+        mat = mat * translation(o.position.x, o.position.y);
+    }
+    else
+    {
+        //TRS
+        mat = mat * translation(o.position.x, o.position.y);
+        mat = mat * rotation(o.angle);
+        mat = mat * scaling(o.size.x, o.size.y);
+    }
+
+    return mat;
 }
 
 inline std::vector<Object> makeObjects(const Mesh& mesh)
