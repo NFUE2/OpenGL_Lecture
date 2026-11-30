@@ -122,6 +122,53 @@ inline void updateObject(Object& o, const App& app)
     // TODO A2.4: WASD translation, Q/E rotation, Z/X scale, R resets position/angle/size to (0,0)/0/(1,1); use app.dt.
     // Hint: Use app.down(GLFW_KEY_...) for held keys, app.pressed(...) for a new key press, and app.dt for frame time in seconds.
     // Only modify o; do not recreate the VBO or modify shared mesh vertices.
+    // TODO A2.4: WASD로 이동, Q/E로 회전, Z/X로 크기 조절, R로 위치/각도/크기를 (0,0)/0/(1,1)로 초기화한다. app.dt를 사용한다.
+    // 힌트: 누르고 있는 키에는 app.down(GLFW_KEY_...), 새로 눌린 키에는 app.pressed(...), 초 단위 프레임 시간에는 app.dt를 사용한다.
+    // o만 수정한다. VBO를 다시 만들거나 공유 메시의 정점을 수정하지 않는다.
+
+    if (app.pressed(GLFW_KEY_R))
+    {
+        o.position = { 0,0 };
+        o.angle = { 0 };
+        o.size = { 1,1 };
+    }
+
+    if(app.pressed(GLFW_KEY_Z))
+    {
+        o.size.x += .1;
+        o.size.y += .1;
+    }
+    else if (app.pressed(GLFW_KEY_X))
+    {
+        o.size.x -= .1;
+        o.size.y -= .1;
+    }
+
+    if (app.dt && app.down(GLFW_KEY_W))
+    {
+        o.position.y += .1;
+    }
+    else if (app.dt && app.down(GLFW_KEY_A))
+    {
+        o.position.x -= .1;
+    }
+    else if (app.dt && app.down(GLFW_KEY_S))
+    {
+        o.position.y -= .1;
+    }
+    else if (app.dt && app.down(GLFW_KEY_D))
+    {
+        o.position.x += .1;
+    }
+
+    if (app.dt && app.down(GLFW_KEY_Q))
+    {
+        o.angle += 1;
+    }
+    else if (app.dt && app.down(GLFW_KEY_E))
+    {
+        o.angle -= 1;
+    }
 }
 
 inline void drawObject(const Object& o, GLuint program, bool useSRT = false)
