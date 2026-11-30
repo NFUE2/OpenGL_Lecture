@@ -1,13 +1,15 @@
-#pragma once
+﻿#pragma once
 
 #include "mesh.hpp"
 
 // CPU scene data. Mesh is shared; each Object owns only its transform state.
+// CPU 쪽 씬 데이터. Mesh는 공유되며, 각 Object는 자신의 변환 상태만 소유한다.
 struct Object
 {
     const Mesh* mesh = nullptr;
     Vec2 position{};
     float angle = 0; // radians
+                     // 라디안
     Vec2 size{1, 1};
 };
 
@@ -15,21 +17,57 @@ inline Mat3 translation(float x, float y)
 {
     // TODO A2.1a: homogeneous 2D translation matrix.
     // Hint: Initialize Mat3 with nine entries in braces, written row by row as on paper.
-    return Mat3::identity();
+    // TODO A2.1a: 동차 좌표계의 2D 이동 행렬.
+    // 힌트: 중괄호 안에 아홉 개의 성분을 종이에 쓰듯 행 단위로 나열하여 Mat3를 초기화한다.
+
+    Mat3 mat = 
+        Mat3
+        ({
+        1,0,x,
+        0,1,y,
+        0,0,1
+        });
+
+    return mat;
 }
 
 inline Mat3 rotation(float radians)
 {
     // TODO A2.1b: counterclockwise 2D rotation matrix.
     // Hint: Use std::cos(radians), std::sin(radians), and a Mat3 initializer. Write entries row by row.
-    return Mat3::identity();
+    // TODO A2.1b: 반시계 방향 2D 회전 행렬.
+    // 힌트: std::cos(radians), std::sin(radians)와 Mat3 초기화 구문을 사용한다. 성분은 행 단위로 작성한다.
+
+    float angleS = sin(radians);
+    float angleC = cos(radians);
+
+    Mat3 mat =
+        Mat3
+        ({
+        angleC,-angleS,0,
+        angleS,angleC,0,
+        0,0,1
+        });
+
+
+    return mat;
 }
 
 inline Mat3 scaling(float x, float y)
 {
     // TODO A2.1c: independent x/y scaling matrix.
     // Hint: Initialize Mat3 with x/y scale factors and the homogeneous coordinate entry. No OpenGL calls are needed here.
-    return Mat3::identity();
+    // TODO A2.1c: x/y축을 독립적으로 조절하는 크기 변환 행렬.
+    // 힌트: x/y 크기 배율과 동차 좌표 성분으로 Mat3를 초기화한다. 여기서는 OpenGL 호출이 필요 없다.
+
+    Mat3 mat =
+        Mat3
+        ({
+        x,0,0,
+        0,y,0,
+        0,0,1
+        });
+    return mat;
 }
 
 inline Mat3 modelMatrix(const Object& o, bool useSRT = false)
