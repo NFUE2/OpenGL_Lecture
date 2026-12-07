@@ -184,5 +184,5 @@ inline void drawMesh(const Mesh& mesh)
     // 개수(count)는 삼각형 수가 아니라 인덱스 수다.
 
     glBindVertexArray(mesh.vao);
-    glDrawElements(GL_TRIANGLES,mesh.indexCount,GL_UNSIGNED_INT,nullptr);
+    glDrawElements(GL_TRIANGLES, mesh.indexCount, GL_UNSIGNED_INT, nullptr);
 }

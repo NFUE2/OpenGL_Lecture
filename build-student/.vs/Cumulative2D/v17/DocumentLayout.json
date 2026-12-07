@@ -3,13 +3,16 @@
   "WorkspaceRootPath": "D:\\Github\\OpenGL_Lecture\\build-student\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DD197C5E-08A6-3451-8F14-78219E3BE707}|a1.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a1\\mesh.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{522F1BD1-21F9-3EDE-9A99-E329ABFCCE48}|a3.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a3\\camera.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DD197C5E-08A6-3451-8F14-78219E3BE707}|a1.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{522F1BD1-21F9-3EDE-9A99-E329ABFCCE48}|a3.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a3\\scene.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DD197C5E-08A6-3451-8F14-78219E3BE707}|a1.vcxproj|D:\\Github\\OpenGL_Lecture\\support\\course.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{522F1BD1-21F9-3EDE-9A99-E329ABFCCE48}|a3.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a3\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F91BBD2E-6AFB-36BB-8DFC-6FC93AAA7E41}|a2.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,52 +21,65 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 152,
-          "SelectedChildIndex": 0,
+          "DockedWidth": 178,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "main.cpp",
-              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a1\\main.cpp",
-              "RelativeDocumentMoniker": "..\\student\\a1\\main.cpp",
-              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a1\\main.cpp",
-              "RelativeToolTip": "..\\student\\a1\\main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a2\\main.cpp",
+              "RelativeDocumentMoniker": "..\\student\\a2\\main.cpp",
+              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a2\\main.cpp",
+              "RelativeToolTip": "..\\student\\a2\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-23T10:04:16.575Z",
+              "WhenOpened": "2026-12-07T08:19:13.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a3\\main.cpp",
+              "RelativeDocumentMoniker": "..\\student\\a3\\main.cpp",
+              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a3\\main.cpp",
+              "RelativeToolTip": "..\\student\\a3\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxYAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T05:05:07.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "scene.vert",
+              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a3\\scene.vert",
+              "RelativeDocumentMoniker": "..\\student\\a3\\scene.vert",
+              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a3\\scene.vert",
+              "RelativeToolTip": "..\\student\\a3\\scene.vert",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-07T05:05:07.231Z",
               "EditorCaption": ""
             }
           ]
         },
         {
-          "DockedWidth": 248,
-          "SelectedChildIndex": 1,
+          "DockedWidth": 126,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "course.hpp",
-              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\support\\course.hpp",
-              "RelativeDocumentMoniker": "..\\support\\course.hpp",
-              "ToolTip": "D:\\Github\\OpenGL_Lecture\\support\\course.hpp",
-              "RelativeToolTip": "..\\support\\course.hpp",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAAAG8AAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-23T12:35:36.473Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "mesh.hpp",
-              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a1\\mesh.hpp",
-              "RelativeDocumentMoniker": "..\\student\\a1\\mesh.hpp",
-              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a1\\mesh.hpp",
-              "RelativeToolTip": "..\\student\\a1\\mesh.hpp",
-              "ViewState": "AgIAAH4AAAAAAAAAAAAswJoAAAAiAAAAAAAAAA==",
+              "Title": "camera.hpp",
+              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a3\\camera.hpp",
+              "RelativeDocumentMoniker": "..\\student\\a3\\camera.hpp",
+              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a3\\camera.hpp",
+              "RelativeToolTip": "..\\student\\a3\\camera.hpp",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAYwFwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-23T08:18:47.216Z",
+              "WhenOpened": "2026-12-07T05:05:03.722Z",
               "EditorCaption": ""
             }
           ]
