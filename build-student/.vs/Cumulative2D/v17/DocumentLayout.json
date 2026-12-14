@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "D:\\Github\\OpenGL_Lecture\\build-student\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{522F1BD1-21F9-3EDE-9A99-E329ABFCCE48}|a3.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a3\\camera.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{B7D829F5-C074-3AD4-ADEB-98798A6DA21E}|a4.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a4\\texture.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{522F1BD1-21F9-3EDE-9A99-E329ABFCCE48}|a3.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a3\\scene.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{B7D829F5-C074-3AD4-ADEB-98798A6DA21E}|a4.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a4\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{522F1BD1-21F9-3EDE-9A99-E329ABFCCE48}|a3.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a3\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{B7D829F5-C074-3AD4-ADEB-98798A6DA21E}|a4.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a4\\scene.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F91BBD2E-6AFB-36BB-8DFC-6FC93AAA7E41}|a2.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a2\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{B7D829F5-C074-3AD4-ADEB-98798A6DA21E}|a4.vcxproj|D:\\Github\\OpenGL_Lecture\\student\\a4\\scene.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -21,65 +21,65 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 178,
-          "SelectedChildIndex": 2,
+          "DockedWidth": 137,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "main.cpp",
-              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a2\\main.cpp",
-              "RelativeDocumentMoniker": "..\\student\\a2\\main.cpp",
-              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a2\\main.cpp",
-              "RelativeToolTip": "..\\student\\a2\\main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-07T08:19:13.652Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "main.cpp",
-              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a3\\main.cpp",
-              "RelativeDocumentMoniker": "..\\student\\a3\\main.cpp",
-              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a3\\main.cpp",
-              "RelativeToolTip": "..\\student\\a3\\main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAADwvxYAAABYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-07T05:05:07.897Z",
+              "Title": "scene.vert",
+              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a4\\scene.vert",
+              "RelativeDocumentMoniker": "..\\student\\a4\\scene.vert",
+              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a4\\scene.vert",
+              "RelativeToolTip": "..\\student\\a4\\scene.vert",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-14T09:19:59.348Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "scene.vert",
-              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a3\\scene.vert",
-              "RelativeDocumentMoniker": "..\\student\\a3\\scene.vert",
-              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a3\\scene.vert",
-              "RelativeToolTip": "..\\student\\a3\\scene.vert",
-              "ViewState": "AgIAAAAAAAAAAAAAAADwvxYAAAAfAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "scene.frag",
+              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a4\\scene.frag",
+              "RelativeDocumentMoniker": "..\\student\\a4\\scene.frag",
+              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a4\\scene.frag",
+              "RelativeToolTip": "..\\student\\a4\\scene.frag",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAB/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-07T05:05:07.231Z",
+              "WhenOpened": "2026-12-14T09:19:58.566Z",
               "EditorCaption": ""
             }
           ]
         },
         {
-          "DockedWidth": 126,
+          "DockedWidth": 219,
           "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "camera.hpp",
-              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a3\\camera.hpp",
-              "RelativeDocumentMoniker": "..\\student\\a3\\camera.hpp",
-              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a3\\camera.hpp",
-              "RelativeToolTip": "..\\student\\a3\\camera.hpp",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAYwFwAAAAFAAAAAAAAAA==",
+              "Title": "texture.hpp",
+              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a4\\texture.hpp",
+              "RelativeDocumentMoniker": "..\\student\\a4\\texture.hpp",
+              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a4\\texture.hpp",
+              "RelativeToolTip": "..\\student\\a4\\texture.hpp",
+              "ViewState": "AgIAACsAAAAAAAAAAAArwEoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-07T05:05:03.722Z",
+              "WhenOpened": "2026-12-14T09:22:42.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\Github\\OpenGL_Lecture\\student\\a4\\main.cpp",
+              "RelativeDocumentMoniker": "..\\student\\a4\\main.cpp",
+              "ToolTip": "D:\\Github\\OpenGL_Lecture\\student\\a4\\main.cpp",
+              "RelativeToolTip": "..\\student\\a4\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-14T09:20:04.556Z",
               "EditorCaption": ""
             }
           ]

@@ -19,5 +19,8 @@ void main()
 
     // TODO A4.7a: map quad UV to the selected atlas region.
     // Hint: Apply uUvScale and uUvOffset to aUv with GLSL vec2 component-wise multiplication and addition.
-    vUv = aUv;
+    // TODO A4.7a: quad의 UV를 선택한 atlas 영역에 대응시킨다.
+    // 힌트: GLSL vec2의 성분별 곱셈과 덧셈으로 aUv에 uUvScale과 uUvOffset을 적용한다.
+
+    vUv = aUv * uUvScale + uUvOffset;
 }
